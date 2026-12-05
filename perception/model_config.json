@@ -1,0 +1,57 @@
+{
+  "voxel_cfg": {
+    "scale": 100,
+    "spatial_shape": [
+      64,
+      128
+    ],
+    "max_npoint": 250000,
+    "min_npoint": 5000
+  },
+  "model_cfg": {
+    "channels": 32,
+    "num_blocks": 7,
+    "semantic_classes": 4,
+    "instance_classes": 4,
+    "sem2ins_classes": [
+      0
+    ],
+    "with_rgb": true,
+    "grouping_cfg": {
+      "with_pyramid": true,
+      "pyramid_base_size": 0.006,
+      "with_octree": true,
+      "score_thr": 0.2,
+      "radius": 0.006,
+      "mean_active": 300,
+      "class_numpoint_mean": [
+        -1.0,
+        1700.0,
+        16000.0,
+        5000
+      ],
+      "npoint_thr": 0.05,
+      "ignore_classes": [
+        0
+      ]
+    },
+    "instance_voxel_cfg": {
+      "scale": 100,
+      "spatial_shape": 50
+    },
+    "test_cfg": {
+      "lvl_fusion": true,
+      "x4_split": false,
+      "cls_score_thr": 0.001,
+      "mask_score_thr": 0.1,
+      "min_npoint": [
+        -1.0,
+        300.0,
+        500.0,
+        1200.0
+      ],
+      "panoptic_skip_iou": 0.5,
+      "fixed_modules": []
+    }
+  }
+}
